@@ -21,6 +21,8 @@ Fly from the snow lip of Velune to a ring in a hayfield, 2,910 metres below. The
 
 ## First flight
 
+`dist/` isn't kept in this repository. Build it first with `npm ci && npm run build`.
+
 1. **Open [dist/index.html](dist/index.html)** in a browser with WebGL 2. Everything needed to play is inside that file. For development, run `npm run serve` in this directory and visit [the local game](http://127.0.0.1:5173/). The source page uses the installed modules directly. `npm run build` recreates the single-file edition.
 2. On the title screen choose **Flight school** for eight short exercises. The instructor slows time, waits for each input, then trims the suit between exercises. After the glacier, jump to the landing drill. The globe switches between English and 繁體中文.
 3. For a full first run, choose **Fly a line → White Current → To the summit**. Step off. Give the wings about three seconds to fill. The first bed of snow looks far down. Wait for it to come up to you.
